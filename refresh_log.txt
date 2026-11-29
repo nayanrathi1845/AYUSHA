@@ -1,6 +1,6 @@
-NSE nifty 103
-NSE small 103
-NSE vix 103
+NSE nifty 102
+NSE small 102
+NSE vix 102
 ok Integris Medtech | features 24 / 40
 ok Monomark Engineering | features 38 / 47
 ok Swara Baby Products | features 38 / 47

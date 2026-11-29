@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T11:59:57Z",
+ "updatedAt": "2026-11-29T20:35:19Z",
  "source": "investorgain.com (GMP, subscription, IPO details) + NSE (NIFTY 50, Smallcap 100, India VIX)",
  "market": {
   "nifty_ret30": 0.12813,
@@ -12,8 +12,8 @@
   "vix_avg30": 16.39857,
   "vix_chg30": 0.3
  },
- "heat_now": 15.750344827586206,
- "n_ipos_prev30_now": 4,
+ "heat_now": 15.0076,
+ "n_ipos_prev30_now": 3,
  "ipos": [
   {
    "name": "Foodlink F&B Holdings",
@@ -166,7 +166,7 @@
    "name": "Monomark Engineering",
    "status": "Upcoming",
    "price": 65.0,
-   "gmp": 18.0,
+   "gmp": 19.0,
    "size_cr": 175.5,
    "open": "2-Dec",
    "close": "4-Dec",
@@ -186,7 +186,7 @@
    "gmp_trend": "Stable",
    "url": "https://www.investorgain.com/gmp/monomark-engineering-ipo/2232/",
    "features": {
-    "gmp_pct": 27.692308,
+    "gmp_pct": 29.230769,
     "gmp_first_pct": 35.384615,
     "gmp_change_pct": -6.153846,
     "gmp_range_pct": 7.692308,
@@ -376,9 +376,9 @@
   }
  ],
  "log": [
-  "NSE nifty 103",
-  "NSE small 103",
-  "NSE vix 103",
+  "NSE nifty 102",
+  "NSE small 102",
+  "NSE vix 102",
   "ok Integris Medtech | features 24 / 40",
   "ok Monomark Engineering | features 38 / 47",
   "ok Swara Baby Products | features 38 / 47",
