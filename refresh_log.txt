@@ -1,12 +1,13 @@
-NSE nifty 102
-NSE small 102
-NSE vix 102
-ok Travelstack Tech | features 28 / 40
+NSE nifty 103
+NSE small 103
+NSE vix 103
+ok Gujarat Victory Forging | features 24 / 40
 ok Integris Medtech | features 39 / 47
-ok Tmc Transformers (India) | features 38 / 47
+ok Tmc Transformers (India) | features 39 / 47
+ok Travelstack Tech | features 32 / 40
 ok Encube Ethicals | features 39 / 47
-ok Swara Baby Products | features 38 / 47
 ok Monomark Engineering | features 38 / 47
-ok Matangi Rubber | features 39 / 47
+ok Swara Baby Products | features 38 / 47
+ok Matangi Rubber | features 48 / 48
 ok Foodlink F&B Holdings | features 47 / 48
-wrote 8 IPOs
+wrote 9 IPOs
