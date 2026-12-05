@@ -1,6 +1,7 @@
-NSE nifty 104
-NSE small 104
-NSE vix 104
+NSE nifty 103
+NSE small 103
+NSE vix 103
+ok Social Worth Technologies | features 23 / 40
 ok Veritas Finance | features 37 / 47
 ok InCred Holdings | features 39 / 47
 ok Mehta Hitech | features 39 / 47
@@ -13,4 +14,4 @@ ok Encube Ethicals | features 41 / 41
 ok Monomark Engineering | features 47 / 48
 ok Swara Baby Products | features 47 / 48
 ok Matangi Rubber | features 48 / 48
-wrote 12 IPOs
+wrote 13 IPOs
