@@ -1,6 +1,6 @@
-NSE nifty 103
-NSE small 103
-NSE vix 103
+NSE nifty 102
+NSE small 102
+NSE vix 102
 ok Social Worth Technologies | features 24 / 40
 ok Lalbaba Engineering | features 25 / 40
 ok InCred Holdings | features 39 / 47
