@@ -1,16 +1,20 @@
-NSE nifty 102
-NSE small 102
-NSE vix 102
-ok Atomberg Technologies | features 26 / 40
+NSE nifty 103
+NSE small 103
+NSE vix 103
+ok Svatantra Microfin | features 23 / 40
+ok Atomberg Technologies | features 36 / 47
 ok OYO | features 28 / 40
 ok Social Worth Technologies | features 37 / 47
 ok Lalbaba Engineering | features 36 / 47
 ok InCred Holdings | features 39 / 47
 ok Veritas Finance | features 37 / 47
-ok Mehta Hitech | features 39 / 47
-ok Milestone Gears | features 39 / 47
+ok Mehta Hitech | features 48 / 48
+ok Milestone Gears | features 48 / 48
 ok Gujarat Victory Forging | features 48 / 48
+ok Travelstack Tech | features 48 / 48
+ok Integris Medtech | features 48 / 48
+ok Tmc Transformers (India) | features 48 / 48
 ok Encube Ethicals | features 41 / 41
 ok Monomark Engineering | features 47 / 48
 ok Swara Baby Products | features 47 / 48
-wrote 12 IPOs
+wrote 16 IPOs
