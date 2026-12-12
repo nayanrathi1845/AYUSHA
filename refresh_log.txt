@@ -1,19 +1,16 @@
 NSE nifty 104
 NSE small 104
 NSE vix 104
-ok Hotel Polo Towers | features 21 / 40
-ok Anjali Labtech | features 24 / 40
 ok NDR InvIT Trust InvIT | features 21 / 40
-ok Appl Containers | features 31 / 40
-ok Sillverton Industries | features 38 / 47
-ok Svatantra Microfin | features 39 / 47
-ok OYO | features 37 / 41
-ok Atomberg Technologies | features 45 / 48
-ok Lalbaba Engineering | features 41 / 41
-ok Social Worth Technologies | features 46 / 48
-ok Veritas Finance | features 46 / 48
-ok InCred Holdings | features 48 / 48
-ok Mehta Hitech | features 48 / 48
-ok Milestone Gears | features 48 / 48
-ok Gujarat Victory Forging | features 48 / 48
-wrote 15 IPOs
+ok Anjali Labtech | features 24 / 40
+Traceback (most recent call last):
+  File "/home/runner/work/AYUSHA/AYUSHA/scripts/refresh.py", line 387, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/runner/work/AYUSHA/AYUSHA/scripts/refresh.py", line 362, in main
+    feats = build_features(ipo, obj, fin, tr, sb, mkt, heat, n30)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/AYUSHA/AYUSHA/scripts/refresh.py", line 281, in build_features
+    f["gmp_first_pct"] = 100 * tr["first"] / P if tr.get("first") is not None else None
+                         ~~~~~~~~~~~~~~~~~~^~~
+ZeroDivisionError: float division by zero
