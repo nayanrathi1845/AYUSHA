@@ -1,18 +1,14 @@
-NSE nifty 103
-NSE small 103
-NSE vix 103
-ok Anjali Labtech | features 38 / 47
-ok NDR InvIT Trust InvIT | features 21 / 40
-ok Hotel Polo Towers | features 30 / 40
-ok Appl Containers | features 38 / 47
-ok Ujin Pharma | features 39 / 47
-ok Carlsberg India | features 39 / 47
-ok Sillverton Industries | features 38 / 47
-ok Svatantra Microfin | features 39 / 47
-ok Atomberg Technologies | features 45 / 48
-ok OYO | features 37 / 41
-ok Lalbaba Engineering | features 48 / 48
-ok Social Worth Technologies | features 46 / 48
-ok InCred Holdings | features 48 / 48
-ok Veritas Finance | features 46 / 48
-wrote 14 IPOs
+NSE nifty 104
+NSE small 104
+NSE vix 104
+Traceback (most recent call last):
+  File "/home/runner/work/AYUSHA/AYUSHA/scripts/refresh.py", line 387, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/runner/work/AYUSHA/AYUSHA/scripts/refresh.py", line 362, in main
+    feats = build_features(ipo, obj, fin, tr, sb, mkt, heat, n30)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/AYUSHA/AYUSHA/scripts/refresh.py", line 281, in build_features
+    f["gmp_first_pct"] = 100 * tr["first"] / P if tr.get("first") is not None else None
+                         ~~~~~~~~~~~~~~~~~~^~~
+ZeroDivisionError: float division by zero
